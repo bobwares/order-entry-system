@@ -1,0 +1,17 @@
+turn_id,start_time,end_time,elapsed_seconds,branch,commit_sha,summary
+1,2026-03-09T20:40:58Z,2026-03-09T20:42:56Z,118,[not-a-git-repo],[none],Create initial workspace scaffold and draft order entry requirements
+2,2026-03-09T20:54:05Z,2026-03-09T20:58:08Z,243,[not-a-git-repo],[none],Reorganize specifications into module requirements and add top-level spec index
+3,2026-03-09T21:08:50Z,2026-03-09T21:11:08Z,138,[not-a-git-repo],[none],Flatten apps directory and create customer-profile app workspace
+4,2026-03-09T21:36:51Z,2026-03-09T21:38:48Z,117,[not-a-git-repo],[none],Create customer-profile application pattern from requirements and domain design
+5,2026-03-09T21:45:32Z,2026-03-09T21:48:33Z,181,[not-a-git-repo],[none],Create generic application pattern from customer-profile pattern
+6,2026-03-09T21:57:45Z,2026-03-09T22:26:28Z,1723,[not-a-git-repo],[none],Build customer-profile application workspace and verify web-api-worker integration
+7,2026-03-09T21:58:31Z,2026-03-09T21:58:57Z,26,[not-a-git-repo],[none],Add a root .gitignore with IDE entries and common workspace ignore rules
+8,2026-03-09T22:05:54Z,2026-03-09T22:06:03Z,10,[not-a-git-repo],[none],Update the root README with the enterprise application development workflow and recorded project steps
+9,2026-03-09T23:14:18Z,2026-03-09T23:36:04Z,1306,[not-a-git-repo],[none],Restructure customer-profile name phone and address schemas across the app and DDD document
+10,2026-03-09T23:39:31Z,2026-03-09T23:42:40Z,189,[not-a-git-repo],[none],Align customer-profile source and config with governance metadata and verification
+11,2026-03-10T01:49:38Z,2026-03-10T07:32:44Z,20586,[not-a-git-repo],[none],Implement the Bob's Market landing page app from the UI spec and verify a production build
+12,2026-03-10T07:44:41Z,2026-03-10T07:45:22Z,42,[not-a-git-repo],[none],Add a landing-page Makefile with default local start commands on port 3005
+13,2026-03-10T07:49:43Z,2026-03-10T07:55:27Z,344,[not-a-git-repo],[none],Fix the landing-page Makefile so dev and start run correctly on port 3005
+14,2026-03-10T16:38:00Z,2026-03-10T16:44:34Z,394,[not-a-git-repo],[none],Add login and registration frontend specs under specifications/web and update the README indexes
+15,2026-03-10T16:45:30Z,2026-03-10T16:52:58Z,448,[not-a-git-repo],[none],Move selected module specs into specifications/backend and update live documentation links
+16,2026-03-10T16:53:20Z,2026-03-10T16:57:28Z,248,[not-a-git-repo],[none],Move products into specifications/backend and update the remaining spec references

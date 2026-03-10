@@ -1,0 +1,13 @@
+{
+  "turnId": 2,
+  "startedAt": "2026-03-09T20:54:05Z",
+  "finishedAt": "2026-03-09T20:58:08Z",
+  "skillsExecuted": [
+    "session-end",
+    "turn-init"
+  ],
+  "agentsExecuted": [
+    "codex"
+  ],
+  "notes": "Replaced the single nested order-entry specification with a module-based specifications layout and updated the overview documents to match."
+}

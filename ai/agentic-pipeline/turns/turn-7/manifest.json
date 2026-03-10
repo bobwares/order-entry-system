@@ -1,0 +1,33 @@
+{
+  "turnId": 7,
+  "status": "completed",
+  "startedAt": "2026-03-09T21:58:31Z",
+  "endedAt": "2026-03-09T21:58:57Z",
+  "elapsedSeconds": 26,
+  "projectRoot": "/Users/bobware/gallery/order-entry-system",
+  "branch": "[not-a-git-repo]",
+  "commitSha": "[none]",
+  "skillsExecuted": [
+    "session-end",
+    "turn-init"
+  ],
+  "agentsExecuted": [
+    "codex"
+  ],
+  "artifacts": [
+    ".gitignore",
+    "ai/agentic-pipeline/turns/turn-7/session_context.md",
+    "ai/agentic-pipeline/turns/turn-7/execution_trace.json",
+    "ai/agentic-pipeline/turns/turn-7/pull_request.md",
+    "ai/agentic-pipeline/turns/turn-7/adr.md",
+    "ai/agentic-pipeline/turns/turn-7/manifest.json"
+  ],
+  "artifactHashes": {
+    ".gitignore": "05fa91bca8b206785ed38d6bd00a188025fb095def0550f2b5a9443b0bf46fbf",
+    "ai/agentic-pipeline/turns/turn-7/session_context.md": "b374ae9ddefbcb772abaf51eb46faedbf744d399c612c46b0b2d3f0d5069be3a",
+    "ai/agentic-pipeline/turns/turn-7/execution_trace.json": "d23cf276adb02cdf105699d9978c97693b2f7689b3aa0fe905c9742084ec2218",
+    "ai/agentic-pipeline/turns/turn-7/pull_request.md": "6a0b17290e3004a73f12dcbb25181656f412eaca8a2a2b81fcec1130f1592e14",
+    "ai/agentic-pipeline/turns/turn-7/adr.md": "1f3dac03a867034e604421ff89b08aa45285bae0581549e20a56229f9c035536"
+  },
+  "summary": "Added a root .gitignore with IDE entries and common workspace ignore rules."
+}

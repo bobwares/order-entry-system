@@ -1,0 +1,108 @@
+{
+  "turnId": 12,
+  "execution": {
+    "tracePath": "./ai/agentic-pipeline/turns/turn-12/execution_trace.json",
+    "skillsExecuted": [
+      "session-end",
+      "turn-init"
+    ],
+    "agentsExecuted": [
+      "codex"
+    ]
+  },
+  "tasks": [
+    {
+      "taskId": "T12-1",
+      "agent": "claude",
+      "inputs": [
+        "apps/landing-page/package.json",
+        "/Users/bobware/coding-agents-config/skills/turn-init/SKILL.md",
+        "/Users/bobware/coding-agents-config/skills/session-end/SKILL.md"
+      ],
+      "outputs": [
+        {
+          "path": "ai/agentic-pipeline/turns/turn-12/session_context.md",
+          "sha256": "645265985dbfafa33683ffa49d289d59dc4ee9201a2945a80fdc03d18669fe8f"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-12/execution_trace.json",
+          "sha256": "479a95e26e1ea4222832234a04db693187963505d0ab543bc1d3b65e181549b4"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-12/pull_request.md",
+          "sha256": "edfea9f6ee1afe5d2caf6954acd38512f840ecafe6bfadc437a1c1c15d7fa6c3"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-12/adr.md",
+          "sha256": "8e7f77af74f0f56122910ddb29948de1054f2ac2e9260fd83ef0c8d87c5fd31f"
+        },
+        {
+          "path": "apps/landing-page/Makefile",
+          "sha256": "5b3c5cc02db7a6465adf2498cea6883a2844eec8609e1691f9f82621cafd16a1"
+        }
+      ],
+      "validations": [
+        {
+          "rule": "metadata-headers",
+          "status": "pass",
+          "detailsPath": ""
+        },
+        {
+          "rule": "typecheck",
+          "status": "skipped",
+          "detailsPath": ""
+        },
+        {
+          "rule": "build-succeeds",
+          "status": "skipped",
+          "detailsPath": ""
+        },
+        {
+          "rule": "lint-clean",
+          "status": "skipped",
+          "detailsPath": ""
+        },
+        {
+          "rule": "tests-pass",
+          "status": "skipped",
+          "detailsPath": ""
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "promptHash": "69b5009810f08d893dcc34c3c5a225eb5936c90bbd6b65a4c22be56772d62871",
+    "tools": [
+      "Bash",
+      "Edit",
+      "Read",
+      "Write"
+    ],
+    "startedAt": "2026-03-10T07:44:41Z",
+    "finishedAt": "2026-03-10T07:45:22Z",
+    "activePatternName": "",
+    "activePatternPath": ""
+  },
+  "outputs": [
+    {
+      "path": "ai/agentic-pipeline/turns/turn-12/session_context.md",
+      "sha256": "645265985dbfafa33683ffa49d289d59dc4ee9201a2945a80fdc03d18669fe8f"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-12/execution_trace.json",
+      "sha256": "479a95e26e1ea4222832234a04db693187963505d0ab543bc1d3b65e181549b4"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-12/pull_request.md",
+      "sha256": "edfea9f6ee1afe5d2caf6954acd38512f840ecafe6bfadc437a1c1c15d7fa6c3"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-12/adr.md",
+      "sha256": "8e7f77af74f0f56122910ddb29948de1054f2ac2e9260fd83ef0c8d87c5fd31f"
+    },
+    {
+      "path": "apps/landing-page/Makefile",
+      "sha256": "5b3c5cc02db7a6465adf2498cea6883a2844eec8609e1691f9f82621cafd16a1"
+    }
+  ]
+}

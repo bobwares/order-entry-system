@@ -1,0 +1,39 @@
+{
+  "turnId": 9,
+  "status": "completed",
+  "startedAt": "2026-03-09T23:14:18Z",
+  "endedAt": "2026-03-09T23:36:04Z",
+  "elapsedSeconds": 1306,
+  "projectRoot": "/Users/bobware/gallery/order-entry-system",
+  "branch": "[not-a-git-repo]",
+  "commitSha": "[none]",
+  "skillsExecuted": [
+    "git-status"
+  ],
+  "agentsExecuted": [
+    "codex"
+  ],
+  "artifacts": [
+    "apps/customer-profile/shared/src/contracts/customer-profile.ts",
+    "apps/customer-profile/shared/src/validation/customer-profile.ts",
+    "apps/customer-profile/api/src/shared-contracts.ts",
+    "apps/customer-profile/api/src/modules/customers/customers.service.ts",
+    "apps/customer-profile/api/src/modules/customers/customer.seed.ts",
+    "apps/customer-profile/api/src/modules/profile/profile.fixture.ts",
+    "apps/customer-profile/api/src/modules/registration/registration.controller.ts",
+    "apps/customer-profile/api/data/customers.json",
+    "apps/customer-profile/api/test/customers.service.spec.ts",
+    "apps/customer-profile/api/test/profile.service.spec.ts",
+    "apps/customer-profile/web/src/features/customers/customer-crud-app.tsx",
+    "apps/customer-profile/web/src/app/globals.css",
+    "apps/customer-profile/web/src/lib/api.test.ts",
+    "apps/customer-profile/e2e/tests/customer-profile-home.spec.ts",
+    "specifications/customer-profile/domain-design-document.md",
+    "ai/agentic-pipeline/turns/turn-9/session_context.md",
+    "ai/agentic-pipeline/turns/turn-9/execution_trace.json",
+    "ai/agentic-pipeline/turns/turn-9/pull_request.md",
+    "ai/agentic-pipeline/turns/turn-9/adr.md",
+    "ai/agentic-pipeline/turns/turn-9/manifest.json"
+  ],
+  "summary": "Restructure customer-profile name, phone, and address schemas across the app and DDD document."
+}

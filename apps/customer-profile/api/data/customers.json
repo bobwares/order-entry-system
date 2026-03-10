@@ -1,0 +1,84 @@
+[
+  {
+    "id": "cust_5944c41e",
+    "fullName": {
+      "last": "Adelmann",
+      "first": "Robert",
+      "middleInitial": ""
+    },
+    "email": "bobwares@outlooks.com",
+    "phone": {
+      "category": "work",
+      "countryCode": "1",
+      "areaCode": "636",
+      "prefix": "999",
+      "lineNumber": "9999",
+      "extension": ""
+    },
+    "company": "Bobwares",
+    "status": "active",
+    "preferredLanguage": "en-US",
+    "preferredCurrency": "USD",
+    "shippingAddress": {
+      "addressLine1": "203 Copperwood Trail Court",
+      "addressLine2": "",
+      "city": "",
+      "region": "",
+      "postalCode": "",
+      "country": ""
+    },
+    "billingAddress": {
+      "addressLine1": "",
+      "addressLine2": "",
+      "city": "",
+      "region": "",
+      "postalCode": "",
+      "country": ""
+    },
+    "newsletterOptIn": true,
+    "notes": "",
+    "createdAt": "2026-03-09T22:49:55.295Z",
+    "updatedAt": "2026-03-09T22:49:55.295Z"
+  },
+  {
+    "id": "cust_demo_001",
+    "fullName": {
+      "last": "Thompson",
+      "first": "Avery",
+      "middleInitial": ""
+    },
+    "email": "avery.thompson@northstar.example",
+    "phone": {
+      "category": "work",
+      "countryCode": "1",
+      "areaCode": "312",
+      "prefix": "555",
+      "lineNumber": "0188",
+      "extension": "204"
+    },
+    "company": "Northstar Industrial",
+    "status": "active",
+    "preferredLanguage": "en-US",
+    "preferredCurrency": "USD",
+    "shippingAddress": {
+      "addressLine1": "401 W Fulton Market",
+      "addressLine2": "Suite 1200",
+      "city": "Chicago",
+      "region": "IL",
+      "postalCode": "60607",
+      "country": "US"
+    },
+    "billingAddress": {
+      "addressLine1": "233 N Michigan Ave",
+      "addressLine2": "Floor 8",
+      "city": "Chicago",
+      "region": "IL",
+      "postalCode": "60601",
+      "country": "US"
+    },
+    "newsletterOptIn": true,
+    "notes": "Prefers shipping notifications by email.",
+    "createdAt": "2026-03-09T22:35:00.000Z",
+    "updatedAt": "2026-03-09T22:35:00.000Z"
+  }
+]

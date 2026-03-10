@@ -1,0 +1,14 @@
+{
+  "name": "@customer-profile/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'No lint configured for @customer-profile/shared yet'",
+    "test": "echo 'No tests for @customer-profile/shared yet'",
+    "build": "echo 'Shared package is source-only for workspace consumers'"
+  }
+}

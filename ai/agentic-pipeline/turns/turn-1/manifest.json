@@ -1,0 +1,31 @@
+{
+  "turnId": 1,
+  "status": "completed",
+  "startedAt": "2026-03-09T20:40:58Z",
+  "endedAt": "2026-03-09T20:42:56Z",
+  "elapsedSeconds": 118,
+  "projectRoot": "/Users/bobware/gallery/order-entry-system",
+  "branch": "[not-a-git-repo]",
+  "commitSha": "[none]",
+  "skillsExecuted": [
+    "session-start",
+    "turn-init",
+    "spec-prd-new",
+    "session-end"
+  ],
+  "agentsExecuted": [
+    "codex"
+  ],
+  "artifacts": [
+    "ai/agentic-pipeline/turns/turn-1/session_context.md",
+    "ai/agentic-pipeline/turns/turn-1/execution_trace.json",
+    "ai/agentic-pipeline/turns/turn-1/pull_request.md",
+    "ai/agentic-pipeline/turns/turn-1/adr.md",
+    "ai/agentic-pipeline/turns/turn-1/manifest.json",
+    "specifications/order-entry-system/requirements.md",
+    ".claude/prds/order-entry-system.md",
+    "apps/order-entry-system/README.md",
+    "README.md"
+  ],
+  "summary": "Created the initial workspace scaffold and drafted the order entry system requirements document."
+}

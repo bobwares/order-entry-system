@@ -1,0 +1,33 @@
+{
+  "turnId": 8,
+  "status": "completed",
+  "startedAt": "2026-03-09T22:05:54Z",
+  "endedAt": "2026-03-09T22:06:03Z",
+  "elapsedSeconds": 10,
+  "projectRoot": "/Users/bobware/gallery/order-entry-system",
+  "branch": "[not-a-git-repo]",
+  "commitSha": "[none]",
+  "skillsExecuted": [
+    "session-end",
+    "turn-init"
+  ],
+  "agentsExecuted": [
+    "codex"
+  ],
+  "artifacts": [
+    "README.md",
+    "ai/agentic-pipeline/turns/turn-8/session_context.md",
+    "ai/agentic-pipeline/turns/turn-8/execution_trace.json",
+    "ai/agentic-pipeline/turns/turn-8/pull_request.md",
+    "ai/agentic-pipeline/turns/turn-8/adr.md",
+    "ai/agentic-pipeline/turns/turn-8/manifest.json"
+  ],
+  "artifactHashes": {
+    "README.md": "d39b7fa4443762518ef5c5d2a6c211178515e6b1e5f914dd3bdbed9371a99d34",
+    "ai/agentic-pipeline/turns/turn-8/session_context.md": "aeb0cdbe542b1dfc2e4ed8f4a5607fc50c36891e0e353b6b7b9f938c9a15d468",
+    "ai/agentic-pipeline/turns/turn-8/execution_trace.json": "671467e74a533763a9cc0376c7cdad6e1247f698fc689086cf5ee916b31c870e",
+    "ai/agentic-pipeline/turns/turn-8/pull_request.md": "8dd31e37215212bd6cf77f3853bf32f5674983814c639a7e3dd857e267dd6825",
+    "ai/agentic-pipeline/turns/turn-8/adr.md": "077ca33fed3968597b9e38c6d542b9057f0233437fbeb76bfeac359e9bad61f2"
+  },
+  "summary": "Updated the root README to document the enterprise application development workflow and recorded project steps."
+}

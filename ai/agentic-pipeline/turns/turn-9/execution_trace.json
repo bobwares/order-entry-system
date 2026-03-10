@@ -1,0 +1,12 @@
+{
+  "turnId": 9,
+  "startedAt": "2026-03-09T23:14:18Z",
+  "finishedAt": "2026-03-09T23:36:04Z",
+  "skillsExecuted": [
+    "git-status"
+  ],
+  "agentsExecuted": [
+    "codex"
+  ],
+  "notes": "Restructured the customer-profile shared contract, API persistence, fixtures, tests, CRUD form, and the customer-profile DDD document around structured full-name, phone-number, and postal-address value objects."
+}

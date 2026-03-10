@@ -1,0 +1,571 @@
+{
+  "turnId": 10,
+  "execution": {
+    "tracePath": "./ai/agentic-pipeline/turns/turn-10/execution_trace.json",
+    "skillsExecuted": [
+      "session-end",
+      "session-start",
+      "turn-init"
+    ],
+    "agentsExecuted": [
+      "codex"
+    ]
+  },
+  "tasks": [
+    {
+      "taskId": "T10-1",
+      "agent": "codex",
+      "inputs": [
+        "CLAUDE.md",
+        "/Users/bobware/coding-agents-config/skills/session-start/SKILL.md",
+        "/Users/bobware/coding-agents-config/skills/turn-init/SKILL.md",
+        "/Users/bobware/coding-agents-config/skills/session-end/SKILL.md",
+        "~/.claude/skills/session-start/governance-context.md",
+        "~/.claude/skills/session-start/tech-standards-context.md",
+        "~/.claude/skills/session-start/turn-tracking-context.md",
+        "~/.claude/skills/session-start/adr-context.md"
+      ],
+      "outputs": [
+        {
+          "path": "apps/customer-profile/Makefile",
+          "sha256": "95b9eeff2ed1a46c47f31ed97e07c9fbfe535378b2d442381bb24c9cec40acbb"
+        },
+        {
+          "path": "apps/customer-profile/pnpm-workspace.yaml",
+          "sha256": "d68a486440aaa1b5264bf9e05bad90a961f35d0b8c3ee2281cc1525854a9cce6"
+        },
+        {
+          "path": "apps/customer-profile/e2e/playwright.config.ts",
+          "sha256": "4a8b4caf8d6819e9d6e0fa1518764cfbc5e75bea9e8615761a53e82bd81f6ed3"
+        },
+        {
+          "path": "apps/customer-profile/e2e/tests/customer-profile-home.spec.ts",
+          "sha256": "4c7a3aa533c88b79264d7c058b4a3ddc3c15d7322f3873f9471c07492cec74e6"
+        },
+        {
+          "path": "apps/customer-profile/workers/src/jobs/catalog.ts",
+          "sha256": "f1cab4596b77a9972a8538791b3785ccbc379020385b0388c7bbb03c13776010"
+        },
+        {
+          "path": "apps/customer-profile/workers/src/main.ts",
+          "sha256": "50b610560cb46551a1b7a2b8704d598ee49d6dfbc7acbbfb002db74dc2c768f3"
+        },
+        {
+          "path": "apps/customer-profile/workers/src/shared-contracts.ts",
+          "sha256": "4b5d2f5ae466d79613fc6e87676b83603648f25ab3f006728762fb5690fd9556"
+        },
+        {
+          "path": "apps/customer-profile/shared/src/validation/customer-profile.ts",
+          "sha256": "947488e7bd4c74e6e5e729b13950dd9428b124873fa41761004582e0007a3b32"
+        },
+        {
+          "path": "apps/customer-profile/shared/src/auth/roles.ts",
+          "sha256": "4f715b439910bc13a90a4b45f2402a2b6f5c99943e3b37d32bdf072d85eb930b"
+        },
+        {
+          "path": "apps/customer-profile/shared/src/events/customer-events.ts",
+          "sha256": "d73f7a85f6e92a70a02ce3048b364b11724613a56276f3e981f43a300b67f6b3"
+        },
+        {
+          "path": "apps/customer-profile/shared/src/index.ts",
+          "sha256": "2a8ba17961d5be0688b9b645ddf473df37031145cd0daa74d56880af2db556c4"
+        },
+        {
+          "path": "apps/customer-profile/shared/src/ids/customer.ts",
+          "sha256": "2f013e8e7f1d7016b886915a6e8c73a5a68d7d244bcb94dcf1bd7cb59b6ce2c3"
+        },
+        {
+          "path": "apps/customer-profile/shared/src/contracts/customer-profile.ts",
+          "sha256": "e5c4c26fe83bc6f4a640d159aa9b32ea1ee9d0c044bf8e5887bff709ad749838"
+        },
+        {
+          "path": "apps/customer-profile/api/jest.config.ts",
+          "sha256": "bcd825fd1730a8b5c27b509cd99b07125bb75b885a2ba28531cf07a634959e77"
+        },
+        {
+          "path": "apps/customer-profile/api/eslint.config.mjs",
+          "sha256": "5ce1daa68c99c0fca93ab7fab956d62d9fb4c6caae0c50fdbe1c30baaec4d39d"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/order-history/order-history.module.ts",
+          "sha256": "48860325dfb41ff0256be83d05d481181ec2644c8bfb3b6eab452b42b5010dc6"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/order-history/order-history.controller.ts",
+          "sha256": "ce25a4b1b9b6a1f853586cd94dfaa4487be8514e449e6cac23ff10c6f2806df4"
+        },
+        {
+          "path": "apps/customer-profile/api/src/shared-contracts.ts",
+          "sha256": "a9fb2a58deb5f06b165562ccd01d354f361918b345ddebac7d3def8d937a77a3"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/customers/customers.service.ts",
+          "sha256": "bafa43b9b03b576dfaa783d54d85574487230d02b1345988fbd29ae8cc9f3155"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/customers/customers.controller.ts",
+          "sha256": "46a785d65ba46427c0b6813552beb79718178de54b49eaeca9e8104a37f3ca0e"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/customers/customer.seed.ts",
+          "sha256": "df0a7774314cc77e206b38c3adf733dd1e456eb21f7c4d8aef04d3194a4ae2ca"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/customers/customers.module.ts",
+          "sha256": "7106485f4f8f95f55244819062a12c2a41b75076998c2b284b8e89bf45b38b34"
+        },
+        {
+          "path": "apps/customer-profile/api/src/health.controller.ts",
+          "sha256": "cfa30d0989db8b3acf09f6326ee4993c5a593780a17948ffb4551d48675dc86e"
+        },
+        {
+          "path": "apps/customer-profile/api/src/app.module.ts",
+          "sha256": "84251f76c1d39b9bc58fc5bc73e82d8e179715671f2b09b6efa319adb7944cf6"
+        },
+        {
+          "path": "apps/customer-profile/api/src/main.ts",
+          "sha256": "c2bb70477a5b42397287fce659e027602aa722331b599c6ed35dc5f9d5ba7809"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/authentication/authentication.module.ts",
+          "sha256": "1a6c469a592aff7ec61ebb52fd4931d672b0b08a95964e7446848c44afccbf2d"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/authentication/authentication.controller.ts",
+          "sha256": "423d91f45a818d87cc4c84571ee4f8d84b7a2e3af95bc762ef8cfa19ea08182c"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/admin/admin.module.ts",
+          "sha256": "f7a27a949e5975075ec48aeb071e3bc61b7be77664beab6638c009dda1740a2e"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/admin/admin.controller.ts",
+          "sha256": "1ef479e5981bfce49382f5942e8bfea8f38a686264ef1575217a756dc4357ef0"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/preferences/preferences.controller.ts",
+          "sha256": "6c2468e59e63d6b5bd09d95d2c6f2da30dcab8ed06affc309e7cfe1ca2307627"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/preferences/preferences.module.ts",
+          "sha256": "19f8d3c5c8a3cca1ac164254852207b0c95afb8c54fd1f6d00150f5ae3de4f04"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/payment-methods/payment-methods.module.ts",
+          "sha256": "fec3330b2ddde153a888b2aa3cf32cbc257c5e366bc44f37d3351f701163abfa"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/payment-methods/payment-methods.controller.ts",
+          "sha256": "2eeb9db3472f2e5ce3ea331e813620cdb6e8b17186e1bdcf6feba637d25f71e4"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/registration/registration.module.ts",
+          "sha256": "fc530fdef075196780d46a32c1698066d505a30c82e3c2581a879609289bebbd"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/registration/registration.controller.ts",
+          "sha256": "13dceb74a82b49de62a8522a660158d55a7b227e74e40b03ca477e909ce277b2"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/privacy/privacy.controller.ts",
+          "sha256": "ae0d7dad3d0e43e5b49d1fe1389d169a33acf2a026ce30770027725febd76cff"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/privacy/privacy.module.ts",
+          "sha256": "6eb2820243829ed7f8d658b2be5c46226c98a4dd3cec116f3d339a2dc102e9f2"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/profile/profile.fixture.ts",
+          "sha256": "ca682d59620aa0ed3b8badb8112d11a929810e277a2171439a99acb4665b2abe"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/profile/profile.service.ts",
+          "sha256": "24e72fde32cd235a6c4040691e07e73c2f77cbdd57c2911af86aeb9098027c15"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/profile/profile.module.ts",
+          "sha256": "7490b5fcb4bc87fa394bcb789d6f01f79d787ab8054893f858669c2650ae05aa"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/profile/profile.controller.ts",
+          "sha256": "e0dd928487ecf31a9c334dcececeb37080612749e9c2e90280f159f0705c48f6"
+        },
+        {
+          "path": "apps/customer-profile/api/test/profile.service.spec.ts",
+          "sha256": "0d15ad16a33815386fb4fa46f03a4a5cb2b813577cd46ab9414068444da7f8a7"
+        },
+        {
+          "path": "apps/customer-profile/api/test/health.controller.spec.ts",
+          "sha256": "7881cc6dec81a450927c8b00973d0b672e4be9292135ff35b7265be4174aca03"
+        },
+        {
+          "path": "apps/customer-profile/api/test/customers.service.spec.ts",
+          "sha256": "cd9ab5585c7871f68c16aaa150fbdb914fcd513e714afcb42a93dc92ab587b30"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/addresses/addresses.module.ts",
+          "sha256": "a8f1981fbaf7f5632e45c4b65e2bdb3452ad1ff0b2c0bfec8e9d76cf09d0060c"
+        },
+        {
+          "path": "apps/customer-profile/api/src/modules/addresses/addresses.controller.ts",
+          "sha256": "7283a6877e9f0e3968ebff19a459fd8f57f0c1a383d51b26140af354150e3887"
+        },
+        {
+          "path": "apps/customer-profile/web/eslint.config.mjs",
+          "sha256": "03ccae7edb7e0fc48fc7a3dd144ef40143890e848552fe07c5bc24bb24ff8268"
+        },
+        {
+          "path": "apps/customer-profile/web/vitest.config.ts",
+          "sha256": "24ee1b228e0a07fff66e18d12604c43c5d4f9e12c2dbd8e09312042489906833"
+        },
+        {
+          "path": "apps/customer-profile/web/next.config.ts",
+          "sha256": "9b062d94bf9edab6d2055789cdf3cb10005f279e64c262b3ad5fdd4c5e93c07f"
+        },
+        {
+          "path": "apps/customer-profile/web/tests/setup.ts",
+          "sha256": "15b442d624db78d1debf6a010f59b5fa5444236d0d4ace31b72104bdfb868e45"
+        },
+        {
+          "path": "apps/customer-profile/web/src/app/page.tsx",
+          "sha256": "708ad7347a4ac289c5fd8a686255ac2dc16284a111f30a9918062943920a9f1e"
+        },
+        {
+          "path": "apps/customer-profile/web/src/app/account/page.tsx",
+          "sha256": "f9023dbea3b32bc8524c38a74d242fb0f5d34b6415034705ea1458d4f82c6af2"
+        },
+        {
+          "path": "apps/customer-profile/web/src/app/layout.tsx",
+          "sha256": "e85e80e0d99a8e7b2dff2a4487df4d3b0e838c1f26261e5ef6e5f12578ef21f1"
+        },
+        {
+          "path": "apps/customer-profile/web/src/app/admin/page.tsx",
+          "sha256": "5ada5dbec6ca063340dcfe11524096e45be3a44a9c159061a88a3383a43c073f"
+        },
+        {
+          "path": "apps/customer-profile/web/src/lib/api.ts",
+          "sha256": "538c896fd3b28cc392a3599c76a3b2d6c8881098031981102d9d415b67dfdb4b"
+        },
+        {
+          "path": "apps/customer-profile/web/src/lib/api.test.ts",
+          "sha256": "a482f217e08b5bdafc4c6f427e7f59125264c36abda7a7516cf884a0d6430905"
+        },
+        {
+          "path": "apps/customer-profile/web/src/features/customers/customer-crud-app.tsx",
+          "sha256": "beaabe4195e2f48aba786806f5032bf84b16b117d4ed1bfb72d8e3fe72c06e26"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-10/session_context.md",
+          "sha256": "de3915dc4fc4db2f59abe1a101201678305864c2fe87193933cfd4ee03d72755"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-10/execution_trace.json",
+          "sha256": "2c368edfaa589d1929848507b53d5cbeb696c5d89269552ded9572c091731ff5"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-10/pull_request.md",
+          "sha256": "abc72a8b9a5d09dc75f3fd8d0ce2def7cc4784ce359352a61e0787a950c35d40"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-10/adr.md",
+          "sha256": "140f665bec53375d15748ca0eda64d20057461a0afd801aebdb8f768448418b3"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns_index.csv",
+          "sha256": "d313982dd6e811662529b89f415f279a0a0b4ca7aeba635e65c01579e12e2833"
+        }
+      ],
+      "validations": [
+        {
+          "rule": "typecheck",
+          "status": "pass",
+          "detailsPath": ""
+        },
+        {
+          "rule": "tests-pass",
+          "status": "pass",
+          "detailsPath": ""
+        },
+        {
+          "rule": "lint-clean",
+          "status": "pass",
+          "detailsPath": ""
+        },
+        {
+          "rule": "metadata-headers",
+          "status": "pass",
+          "detailsPath": ""
+        },
+        {
+          "rule": "version-incremented",
+          "status": "pass",
+          "detailsPath": ""
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "promptHash": "298caa51c7f968934bf75d568e8f882a71c72594df2a1fa410c50c020886770b",
+    "tools": [
+      "Bash",
+      "Edit",
+      "Grep",
+      "Read",
+      "Write"
+    ],
+    "startedAt": "2026-03-09T23:39:31Z",
+    "finishedAt": "2026-03-09T23:42:40Z",
+    "activePatternName": "",
+    "activePatternPath": ""
+  },
+  "outputs": [
+    {
+      "path": "apps/customer-profile/Makefile",
+      "sha256": "95b9eeff2ed1a46c47f31ed97e07c9fbfe535378b2d442381bb24c9cec40acbb"
+    },
+    {
+      "path": "apps/customer-profile/pnpm-workspace.yaml",
+      "sha256": "d68a486440aaa1b5264bf9e05bad90a961f35d0b8c3ee2281cc1525854a9cce6"
+    },
+    {
+      "path": "apps/customer-profile/e2e/playwright.config.ts",
+      "sha256": "4a8b4caf8d6819e9d6e0fa1518764cfbc5e75bea9e8615761a53e82bd81f6ed3"
+    },
+    {
+      "path": "apps/customer-profile/e2e/tests/customer-profile-home.spec.ts",
+      "sha256": "4c7a3aa533c88b79264d7c058b4a3ddc3c15d7322f3873f9471c07492cec74e6"
+    },
+    {
+      "path": "apps/customer-profile/workers/src/jobs/catalog.ts",
+      "sha256": "f1cab4596b77a9972a8538791b3785ccbc379020385b0388c7bbb03c13776010"
+    },
+    {
+      "path": "apps/customer-profile/workers/src/main.ts",
+      "sha256": "50b610560cb46551a1b7a2b8704d598ee49d6dfbc7acbbfb002db74dc2c768f3"
+    },
+    {
+      "path": "apps/customer-profile/workers/src/shared-contracts.ts",
+      "sha256": "4b5d2f5ae466d79613fc6e87676b83603648f25ab3f006728762fb5690fd9556"
+    },
+    {
+      "path": "apps/customer-profile/shared/src/validation/customer-profile.ts",
+      "sha256": "947488e7bd4c74e6e5e729b13950dd9428b124873fa41761004582e0007a3b32"
+    },
+    {
+      "path": "apps/customer-profile/shared/src/auth/roles.ts",
+      "sha256": "4f715b439910bc13a90a4b45f2402a2b6f5c99943e3b37d32bdf072d85eb930b"
+    },
+    {
+      "path": "apps/customer-profile/shared/src/events/customer-events.ts",
+      "sha256": "d73f7a85f6e92a70a02ce3048b364b11724613a56276f3e981f43a300b67f6b3"
+    },
+    {
+      "path": "apps/customer-profile/shared/src/index.ts",
+      "sha256": "2a8ba17961d5be0688b9b645ddf473df37031145cd0daa74d56880af2db556c4"
+    },
+    {
+      "path": "apps/customer-profile/shared/src/ids/customer.ts",
+      "sha256": "2f013e8e7f1d7016b886915a6e8c73a5a68d7d244bcb94dcf1bd7cb59b6ce2c3"
+    },
+    {
+      "path": "apps/customer-profile/shared/src/contracts/customer-profile.ts",
+      "sha256": "e5c4c26fe83bc6f4a640d159aa9b32ea1ee9d0c044bf8e5887bff709ad749838"
+    },
+    {
+      "path": "apps/customer-profile/api/jest.config.ts",
+      "sha256": "bcd825fd1730a8b5c27b509cd99b07125bb75b885a2ba28531cf07a634959e77"
+    },
+    {
+      "path": "apps/customer-profile/api/eslint.config.mjs",
+      "sha256": "5ce1daa68c99c0fca93ab7fab956d62d9fb4c6caae0c50fdbe1c30baaec4d39d"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/order-history/order-history.module.ts",
+      "sha256": "48860325dfb41ff0256be83d05d481181ec2644c8bfb3b6eab452b42b5010dc6"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/order-history/order-history.controller.ts",
+      "sha256": "ce25a4b1b9b6a1f853586cd94dfaa4487be8514e449e6cac23ff10c6f2806df4"
+    },
+    {
+      "path": "apps/customer-profile/api/src/shared-contracts.ts",
+      "sha256": "a9fb2a58deb5f06b165562ccd01d354f361918b345ddebac7d3def8d937a77a3"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/customers/customers.service.ts",
+      "sha256": "bafa43b9b03b576dfaa783d54d85574487230d02b1345988fbd29ae8cc9f3155"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/customers/customers.controller.ts",
+      "sha256": "46a785d65ba46427c0b6813552beb79718178de54b49eaeca9e8104a37f3ca0e"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/customers/customer.seed.ts",
+      "sha256": "df0a7774314cc77e206b38c3adf733dd1e456eb21f7c4d8aef04d3194a4ae2ca"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/customers/customers.module.ts",
+      "sha256": "7106485f4f8f95f55244819062a12c2a41b75076998c2b284b8e89bf45b38b34"
+    },
+    {
+      "path": "apps/customer-profile/api/src/health.controller.ts",
+      "sha256": "cfa30d0989db8b3acf09f6326ee4993c5a593780a17948ffb4551d48675dc86e"
+    },
+    {
+      "path": "apps/customer-profile/api/src/app.module.ts",
+      "sha256": "84251f76c1d39b9bc58fc5bc73e82d8e179715671f2b09b6efa319adb7944cf6"
+    },
+    {
+      "path": "apps/customer-profile/api/src/main.ts",
+      "sha256": "c2bb70477a5b42397287fce659e027602aa722331b599c6ed35dc5f9d5ba7809"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/authentication/authentication.module.ts",
+      "sha256": "1a6c469a592aff7ec61ebb52fd4931d672b0b08a95964e7446848c44afccbf2d"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/authentication/authentication.controller.ts",
+      "sha256": "423d91f45a818d87cc4c84571ee4f8d84b7a2e3af95bc762ef8cfa19ea08182c"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/admin/admin.module.ts",
+      "sha256": "f7a27a949e5975075ec48aeb071e3bc61b7be77664beab6638c009dda1740a2e"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/admin/admin.controller.ts",
+      "sha256": "1ef479e5981bfce49382f5942e8bfea8f38a686264ef1575217a756dc4357ef0"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/preferences/preferences.controller.ts",
+      "sha256": "6c2468e59e63d6b5bd09d95d2c6f2da30dcab8ed06affc309e7cfe1ca2307627"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/preferences/preferences.module.ts",
+      "sha256": "19f8d3c5c8a3cca1ac164254852207b0c95afb8c54fd1f6d00150f5ae3de4f04"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/payment-methods/payment-methods.module.ts",
+      "sha256": "fec3330b2ddde153a888b2aa3cf32cbc257c5e366bc44f37d3351f701163abfa"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/payment-methods/payment-methods.controller.ts",
+      "sha256": "2eeb9db3472f2e5ce3ea331e813620cdb6e8b17186e1bdcf6feba637d25f71e4"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/registration/registration.module.ts",
+      "sha256": "fc530fdef075196780d46a32c1698066d505a30c82e3c2581a879609289bebbd"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/registration/registration.controller.ts",
+      "sha256": "13dceb74a82b49de62a8522a660158d55a7b227e74e40b03ca477e909ce277b2"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/privacy/privacy.controller.ts",
+      "sha256": "ae0d7dad3d0e43e5b49d1fe1389d169a33acf2a026ce30770027725febd76cff"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/privacy/privacy.module.ts",
+      "sha256": "6eb2820243829ed7f8d658b2be5c46226c98a4dd3cec116f3d339a2dc102e9f2"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/profile/profile.fixture.ts",
+      "sha256": "ca682d59620aa0ed3b8badb8112d11a929810e277a2171439a99acb4665b2abe"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/profile/profile.service.ts",
+      "sha256": "24e72fde32cd235a6c4040691e07e73c2f77cbdd57c2911af86aeb9098027c15"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/profile/profile.module.ts",
+      "sha256": "7490b5fcb4bc87fa394bcb789d6f01f79d787ab8054893f858669c2650ae05aa"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/profile/profile.controller.ts",
+      "sha256": "e0dd928487ecf31a9c334dcececeb37080612749e9c2e90280f159f0705c48f6"
+    },
+    {
+      "path": "apps/customer-profile/api/test/profile.service.spec.ts",
+      "sha256": "0d15ad16a33815386fb4fa46f03a4a5cb2b813577cd46ab9414068444da7f8a7"
+    },
+    {
+      "path": "apps/customer-profile/api/test/health.controller.spec.ts",
+      "sha256": "7881cc6dec81a450927c8b00973d0b672e4be9292135ff35b7265be4174aca03"
+    },
+    {
+      "path": "apps/customer-profile/api/test/customers.service.spec.ts",
+      "sha256": "cd9ab5585c7871f68c16aaa150fbdb914fcd513e714afcb42a93dc92ab587b30"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/addresses/addresses.module.ts",
+      "sha256": "a8f1981fbaf7f5632e45c4b65e2bdb3452ad1ff0b2c0bfec8e9d76cf09d0060c"
+    },
+    {
+      "path": "apps/customer-profile/api/src/modules/addresses/addresses.controller.ts",
+      "sha256": "7283a6877e9f0e3968ebff19a459fd8f57f0c1a383d51b26140af354150e3887"
+    },
+    {
+      "path": "apps/customer-profile/web/eslint.config.mjs",
+      "sha256": "03ccae7edb7e0fc48fc7a3dd144ef40143890e848552fe07c5bc24bb24ff8268"
+    },
+    {
+      "path": "apps/customer-profile/web/vitest.config.ts",
+      "sha256": "24ee1b228e0a07fff66e18d12604c43c5d4f9e12c2dbd8e09312042489906833"
+    },
+    {
+      "path": "apps/customer-profile/web/next.config.ts",
+      "sha256": "9b062d94bf9edab6d2055789cdf3cb10005f279e64c262b3ad5fdd4c5e93c07f"
+    },
+    {
+      "path": "apps/customer-profile/web/tests/setup.ts",
+      "sha256": "15b442d624db78d1debf6a010f59b5fa5444236d0d4ace31b72104bdfb868e45"
+    },
+    {
+      "path": "apps/customer-profile/web/src/app/page.tsx",
+      "sha256": "708ad7347a4ac289c5fd8a686255ac2dc16284a111f30a9918062943920a9f1e"
+    },
+    {
+      "path": "apps/customer-profile/web/src/app/account/page.tsx",
+      "sha256": "f9023dbea3b32bc8524c38a74d242fb0f5d34b6415034705ea1458d4f82c6af2"
+    },
+    {
+      "path": "apps/customer-profile/web/src/app/layout.tsx",
+      "sha256": "e85e80e0d99a8e7b2dff2a4487df4d3b0e838c1f26261e5ef6e5f12578ef21f1"
+    },
+    {
+      "path": "apps/customer-profile/web/src/app/admin/page.tsx",
+      "sha256": "5ada5dbec6ca063340dcfe11524096e45be3a44a9c159061a88a3383a43c073f"
+    },
+    {
+      "path": "apps/customer-profile/web/src/lib/api.ts",
+      "sha256": "538c896fd3b28cc392a3599c76a3b2d6c8881098031981102d9d415b67dfdb4b"
+    },
+    {
+      "path": "apps/customer-profile/web/src/lib/api.test.ts",
+      "sha256": "a482f217e08b5bdafc4c6f427e7f59125264c36abda7a7516cf884a0d6430905"
+    },
+    {
+      "path": "apps/customer-profile/web/src/features/customers/customer-crud-app.tsx",
+      "sha256": "beaabe4195e2f48aba786806f5032bf84b16b117d4ed1bfb72d8e3fe72c06e26"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-10/session_context.md",
+      "sha256": "de3915dc4fc4db2f59abe1a101201678305864c2fe87193933cfd4ee03d72755"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-10/execution_trace.json",
+      "sha256": "2c368edfaa589d1929848507b53d5cbeb696c5d89269552ded9572c091731ff5"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-10/pull_request.md",
+      "sha256": "abc72a8b9a5d09dc75f3fd8d0ce2def7cc4784ce359352a61e0787a950c35d40"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-10/adr.md",
+      "sha256": "140f665bec53375d15748ca0eda64d20057461a0afd801aebdb8f768448418b3"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns_index.csv",
+      "sha256": "d313982dd6e811662529b89f415f279a0a0b4ca7aeba635e65c01579e12e2833"
+    }
+  ]
+}

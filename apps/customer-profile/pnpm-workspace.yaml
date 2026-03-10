@@ -1,0 +1,14 @@
+# App: Customer Profile
+# File: pnpm-workspace.yaml
+# Version: 0.1.0
+# Turns: 10
+# Author: AI Coding Agent (GPT-5)
+# Date: 2026-03-09T23:39:31Z
+# Description: Declares workspace package locations for the customer-profile monorepo.
+
+packages:
+  - "api"
+  - "web"
+  - "shared"
+  - "workers"
+  - "e2e"

@@ -1,0 +1,329 @@
+{
+  "turnId": 11,
+  "execution": {
+    "tracePath": "./ai/agentic-pipeline/turns/turn-11/execution_trace.json",
+    "skillsExecuted": [
+      "session-end",
+      "session-start",
+      "turn-init"
+    ],
+    "agentsExecuted": [
+      "codex"
+    ]
+  },
+  "tasks": [
+    {
+      "taskId": "T11-1",
+      "agent": "claude",
+      "inputs": [
+        "specifications/landing-page/ui-spec.md",
+        "README.md",
+        "apps/README.md",
+        "/Users/bobware/gallery/claude-code-configuration/CLAUDE.md",
+        "/Users/bobware/coding-agents-config/skills/session-start/SKILL.md",
+        "/Users/bobware/coding-agents-config/skills/session-end/SKILL.md",
+        "/Users/bobware/coding-agents-config/skills/turn-init/SKILL.md",
+        "/Users/bobware/coding-agents-config/skills/session-start/adr-context.md",
+        "/Users/bobware/coding-agents-config/skills/session-start/governance-context.md",
+        "/Users/bobware/coding-agents-config/skills/session-start/tech-standards-context.md",
+        "/Users/bobware/coding-agents-config/skills/session-start/turn-tracking-context.md",
+        "/Users/bobware/.claude/templates/pull_request_template.md",
+        "/Users/bobware/.claude/templates/adr_template.md",
+        "/Users/bobware/.claude/templates/manifest.schema.json"
+      ],
+      "outputs": [
+        {
+          "path": "ai/agentic-pipeline/turns/turn-11/session_context.md",
+          "sha256": "56f25f3ba4b748d14368d3a78088d90efbd500a337d8ebf82b0b21ca6bb853db"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-11/execution_trace.json",
+          "sha256": "58f351a4d27babc092a0eaeff27483fba36351f4a2087d96e8cb5c4a1ca87673"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-11/pull_request.md",
+          "sha256": "eeb3e4263d52467e04b4fe519e6f309e48c247dc5af712df33be02e4721e339b"
+        },
+        {
+          "path": "ai/agentic-pipeline/turns/turn-11/adr.md",
+          "sha256": "a9c408633b601ea46cccea6e2b38f1936b48bddc9c361f975abbbfe73c6d9e56"
+        },
+        {
+          "path": "apps/landing-page/app/globals.css",
+          "sha256": "448b1b5f8ff683e5d04547636c5d79e8850534be1b304208e894f19bdc2f9f8f"
+        },
+        {
+          "path": "apps/landing-page/app/layout.tsx",
+          "sha256": "ac6cb4ed4d05eac1da683e62997d09c182df376670466bfdf6fa288e321c6db4"
+        },
+        {
+          "path": "apps/landing-page/app/page.tsx",
+          "sha256": "242e1364dba7ec9f68bf727a5ef391134445655fdd94cc3055b872547248314d"
+        },
+        {
+          "path": "apps/landing-page/components/landing/categories.tsx",
+          "sha256": "310526484bb55ed1c45ea4d480ca4f0db26b220dee0a10b60f3d0fa4f301a31f"
+        },
+        {
+          "path": "apps/landing-page/components/landing/featured-patterns.tsx",
+          "sha256": "8185f4e04cfe3397c00e2a91b92514efae56cbb99c09b01a060dff84d957da3a"
+        },
+        {
+          "path": "apps/landing-page/components/landing/final-cta.tsx",
+          "sha256": "87b377b1de83c209870b6eb70caa6deb95bb99b8dcd4a877d1b29a7a4d3d1ed5"
+        },
+        {
+          "path": "apps/landing-page/components/landing/hero.tsx",
+          "sha256": "fdbe7c3a3087d91b28b5244f1096579220e8bbfd3353b4891d213edf4eb4ec35"
+        },
+        {
+          "path": "apps/landing-page/components/landing/how-it-works.tsx",
+          "sha256": "1256dc65d168f6fce66b5b0172e1261f7160bcfbc5a16541f8d4416dd1121aae"
+        },
+        {
+          "path": "apps/landing-page/components/landing/newsletter-form.tsx",
+          "sha256": "83124141f03a5ec289844cfe04c7d79ab900a2dfe7fd994107e0fceec6988783"
+        },
+        {
+          "path": "apps/landing-page/components/landing/social-proof.tsx",
+          "sha256": "20bf2977e901ecf6c56aa8f1471a837fd1ade1c10c5ac486e640898a827b49de"
+        },
+        {
+          "path": "apps/landing-page/components/landing/trust-badges.tsx",
+          "sha256": "dbee42c916c652649c3061c8605c1ac8ea48c2e206a71c761d90ca50dbac5036"
+        },
+        {
+          "path": "apps/landing-page/components/layout/footer.tsx",
+          "sha256": "89eed265d545970c86178ac3b0371c396394ae9a9c305f73b0d161ca30b199b0"
+        },
+        {
+          "path": "apps/landing-page/components/layout/header.tsx",
+          "sha256": "427a8dbabfdd35f96638a7478a58f1ef98beb57e755720b94c65826ea47484e6"
+        },
+        {
+          "path": "apps/landing-page/components/providers.tsx",
+          "sha256": "17a89e92e8525c2cea9fc88afd10dce35c2425747e89606d780a25ab94c00616"
+        },
+        {
+          "path": "apps/landing-page/components/ui/button.tsx",
+          "sha256": "4175a47bf75705642ba900e2c3fa07b3f4a4aebe264a12f306e2b5f4f342a9fb"
+        },
+        {
+          "path": "apps/landing-page/components/ui/card.tsx",
+          "sha256": "ecd9b5ce07c094f1a3a063963d4732ab8ee04a227d4b847bd47b453641d676ed"
+        },
+        {
+          "path": "apps/landing-page/components/ui/input.tsx",
+          "sha256": "f23c92b6528e168ac55a885a852df1d5eb76cdab48d0412725a26756a56364be"
+        },
+        {
+          "path": "apps/landing-page/components/ui/tooltip.tsx",
+          "sha256": "918e6d30dc642db74e573b2d0f30d139dfbb0dca64e07802ca78c34b5c0c3634"
+        },
+        {
+          "path": "apps/landing-page/eslint.config.mjs",
+          "sha256": "dead3d9678d0e448c3750e092fdd618b0e7f602e5fb26d14f12da387b5d493e0"
+        },
+        {
+          "path": "apps/landing-page/lib/site-data.ts",
+          "sha256": "ae8ba1b76091b4aba2f7c380713a9e3f9dc6019a897707ef0bd84d371dfe7edf"
+        },
+        {
+          "path": "apps/landing-page/lib/utils.ts",
+          "sha256": "9adb6500ae364159fa28ac99b459c25e04de78ddaa6b8e96b416ccf5bbd0d42e"
+        },
+        {
+          "path": "apps/landing-page/next-env.d.ts",
+          "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+        },
+        {
+          "path": "apps/landing-page/next.config.ts",
+          "sha256": "f7619edbfe0fe114cd773e8dd9e4fe8bf0a7e78c66a2abc38ee39187b4e3d6d2"
+        },
+        {
+          "path": "apps/landing-page/package.json",
+          "sha256": "6b74f51458e763dfd9d93a919824a9f3c7c67146ebf09c8768803ed0a153f169"
+        },
+        {
+          "path": "apps/landing-page/pnpm-lock.yaml",
+          "sha256": "a1549b2c5bef8c78b455bb3816e1f6aad10f6b725243514b3a9694508e437a13"
+        },
+        {
+          "path": "apps/landing-page/postcss.config.mjs",
+          "sha256": "1ede7c33ab5f9fa0bb7ecfb5cd809318a87c78f3c50dd39987be2af01cc3c5a9"
+        },
+        {
+          "path": "apps/landing-page/tsconfig.json",
+          "sha256": "df5dd9cb8545befb603c45e4cb383f65eadd7ea8004b931adbceda9e8ee163b5"
+        }
+      ],
+      "validations": [
+        {
+          "rule": "metadata-headers",
+          "status": "pass",
+          "detailsPath": ""
+        },
+        {
+          "rule": "typecheck",
+          "status": "pass",
+          "detailsPath": ""
+        },
+        {
+          "rule": "build-succeeds",
+          "status": "pass",
+          "detailsPath": ""
+        },
+        {
+          "rule": "lint-clean",
+          "status": "pass",
+          "detailsPath": ""
+        },
+        {
+          "rule": "tests-pass",
+          "status": "skipped",
+          "detailsPath": ""
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "promptHash": "503d239f6031f44bbc052e8c7e7352369541a1f5f075268eb821a1e85a7300ab",
+    "tools": [
+      "Bash",
+      "Edit",
+      "Grep",
+      "Read",
+      "Write"
+    ],
+    "startedAt": "2026-03-10T01:49:38Z",
+    "finishedAt": "2026-03-10T07:32:44Z",
+    "activePatternName": "",
+    "activePatternPath": ""
+  },
+  "outputs": [
+    {
+      "path": "ai/agentic-pipeline/turns/turn-11/session_context.md",
+      "sha256": "56f25f3ba4b748d14368d3a78088d90efbd500a337d8ebf82b0b21ca6bb853db"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-11/execution_trace.json",
+      "sha256": "58f351a4d27babc092a0eaeff27483fba36351f4a2087d96e8cb5c4a1ca87673"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-11/pull_request.md",
+      "sha256": "eeb3e4263d52467e04b4fe519e6f309e48c247dc5af712df33be02e4721e339b"
+    },
+    {
+      "path": "ai/agentic-pipeline/turns/turn-11/adr.md",
+      "sha256": "a9c408633b601ea46cccea6e2b38f1936b48bddc9c361f975abbbfe73c6d9e56"
+    },
+    {
+      "path": "apps/landing-page/app/globals.css",
+      "sha256": "448b1b5f8ff683e5d04547636c5d79e8850534be1b304208e894f19bdc2f9f8f"
+    },
+    {
+      "path": "apps/landing-page/app/layout.tsx",
+      "sha256": "ac6cb4ed4d05eac1da683e62997d09c182df376670466bfdf6fa288e321c6db4"
+    },
+    {
+      "path": "apps/landing-page/app/page.tsx",
+      "sha256": "242e1364dba7ec9f68bf727a5ef391134445655fdd94cc3055b872547248314d"
+    },
+    {
+      "path": "apps/landing-page/components/landing/categories.tsx",
+      "sha256": "310526484bb55ed1c45ea4d480ca4f0db26b220dee0a10b60f3d0fa4f301a31f"
+    },
+    {
+      "path": "apps/landing-page/components/landing/featured-patterns.tsx",
+      "sha256": "8185f4e04cfe3397c00e2a91b92514efae56cbb99c09b01a060dff84d957da3a"
+    },
+    {
+      "path": "apps/landing-page/components/landing/final-cta.tsx",
+      "sha256": "87b377b1de83c209870b6eb70caa6deb95bb99b8dcd4a877d1b29a7a4d3d1ed5"
+    },
+    {
+      "path": "apps/landing-page/components/landing/hero.tsx",
+      "sha256": "fdbe7c3a3087d91b28b5244f1096579220e8bbfd3353b4891d213edf4eb4ec35"
+    },
+    {
+      "path": "apps/landing-page/components/landing/how-it-works.tsx",
+      "sha256": "1256dc65d168f6fce66b5b0172e1261f7160bcfbc5a16541f8d4416dd1121aae"
+    },
+    {
+      "path": "apps/landing-page/components/landing/newsletter-form.tsx",
+      "sha256": "83124141f03a5ec289844cfe04c7d79ab900a2dfe7fd994107e0fceec6988783"
+    },
+    {
+      "path": "apps/landing-page/components/landing/social-proof.tsx",
+      "sha256": "20bf2977e901ecf6c56aa8f1471a837fd1ade1c10c5ac486e640898a827b49de"
+    },
+    {
+      "path": "apps/landing-page/components/landing/trust-badges.tsx",
+      "sha256": "dbee42c916c652649c3061c8605c1ac8ea48c2e206a71c761d90ca50dbac5036"
+    },
+    {
+      "path": "apps/landing-page/components/layout/footer.tsx",
+      "sha256": "89eed265d545970c86178ac3b0371c396394ae9a9c305f73b0d161ca30b199b0"
+    },
+    {
+      "path": "apps/landing-page/components/layout/header.tsx",
+      "sha256": "427a8dbabfdd35f96638a7478a58f1ef98beb57e755720b94c65826ea47484e6"
+    },
+    {
+      "path": "apps/landing-page/components/providers.tsx",
+      "sha256": "17a89e92e8525c2cea9fc88afd10dce35c2425747e89606d780a25ab94c00616"
+    },
+    {
+      "path": "apps/landing-page/components/ui/button.tsx",
+      "sha256": "4175a47bf75705642ba900e2c3fa07b3f4a4aebe264a12f306e2b5f4f342a9fb"
+    },
+    {
+      "path": "apps/landing-page/components/ui/card.tsx",
+      "sha256": "ecd9b5ce07c094f1a3a063963d4732ab8ee04a227d4b847bd47b453641d676ed"
+    },
+    {
+      "path": "apps/landing-page/components/ui/input.tsx",
+      "sha256": "f23c92b6528e168ac55a885a852df1d5eb76cdab48d0412725a26756a56364be"
+    },
+    {
+      "path": "apps/landing-page/components/ui/tooltip.tsx",
+      "sha256": "918e6d30dc642db74e573b2d0f30d139dfbb0dca64e07802ca78c34b5c0c3634"
+    },
+    {
+      "path": "apps/landing-page/eslint.config.mjs",
+      "sha256": "dead3d9678d0e448c3750e092fdd618b0e7f602e5fb26d14f12da387b5d493e0"
+    },
+    {
+      "path": "apps/landing-page/lib/site-data.ts",
+      "sha256": "ae8ba1b76091b4aba2f7c380713a9e3f9dc6019a897707ef0bd84d371dfe7edf"
+    },
+    {
+      "path": "apps/landing-page/lib/utils.ts",
+      "sha256": "9adb6500ae364159fa28ac99b459c25e04de78ddaa6b8e96b416ccf5bbd0d42e"
+    },
+    {
+      "path": "apps/landing-page/next-env.d.ts",
+      "sha256": "85ae5aee75f011967cf2d25cbc342f62d69314e9d925f7f4aa3456fc2cffcca6"
+    },
+    {
+      "path": "apps/landing-page/next.config.ts",
+      "sha256": "f7619edbfe0fe114cd773e8dd9e4fe8bf0a7e78c66a2abc38ee39187b4e3d6d2"
+    },
+    {
+      "path": "apps/landing-page/package.json",
+      "sha256": "6b74f51458e763dfd9d93a919824a9f3c7c67146ebf09c8768803ed0a153f169"
+    },
+    {
+      "path": "apps/landing-page/pnpm-lock.yaml",
+      "sha256": "a1549b2c5bef8c78b455bb3816e1f6aad10f6b725243514b3a9694508e437a13"
+    },
+    {
+      "path": "apps/landing-page/postcss.config.mjs",
+      "sha256": "1ede7c33ab5f9fa0bb7ecfb5cd809318a87c78f3c50dd39987be2af01cc3c5a9"
+    },
+    {
+      "path": "apps/landing-page/tsconfig.json",
+      "sha256": "df5dd9cb8545befb603c45e4cb383f65eadd7ea8004b931adbceda9e8ee163b5"
+    }
+  ]
+}
